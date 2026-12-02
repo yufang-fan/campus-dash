@@ -1,0 +1,17 @@
+
+# 私有凭据只通过环境或仓库外受控文件注入
+.env
+.env.*
+!.env.example
+
+# 私钥和本地验收产物
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+/campus-dash-backend/verification/
+/campus-dash-backend/bench/reports/**/*.json
+/campus-dash-frontend/verification/**/*.json
+/campus-dash-frontend/verification/**/*.log
+/campus-dash-frontend/verification/**/*.tsv
